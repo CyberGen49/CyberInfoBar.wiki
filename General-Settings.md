@@ -42,6 +42,8 @@ Defines the path to variables file containing appearance options. This option ca
 * **Valid:** *Any file path ending in .ini or .inc*
 * **Default:** `%appdata%\Rainmeter\CyberInfoBar\Themes\Default.ini`
 
+
+
 ## Battery Indicator Options
 
 ### Battery Indicator - `barBatteryIndicator`
@@ -59,6 +61,8 @@ This setting has no effect if `barBatteryIndicator` is set to false.
 
 * **Valid:** `true`, `auto`, `false`
 * **Default:** `auto`
+
+
 
 ## Bar Menu Options
 
