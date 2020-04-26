@@ -1,4 +1,4 @@
-## Getting started
+## Getting Started
 
 Setting up CyberInfoBar is easy! Just follow these simple steps and you'll be up and going right away.
 
