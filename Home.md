@@ -18,7 +18,8 @@ At this point, CyberInfoBar should be loaded at the top of your main monitor.
 
 Now that you've got CyberInfoBar installed, check out the other wiki pages for more information.
 
-* Adding Files to Dynamic Menus
-* Chaning General Settings
-* Customizing the Appearance of CyberInfoBar
-
+* [Getting Started](https://github.com/CyberGen49/CyberInfoBar/wiki)
+* [Adding Files to Menus](https://github.com/CyberGen49/CyberInfoBar/wiki/Adding-Files-to-Menus)
+* [Variable Basics](https://github.com/CyberGen49/CyberInfoBar/wiki/Variable-Basics)
+    * [General Settings](https://github.com/CyberGen49/CyberInfoBar/wiki/General-Settings)
+    * [Appearance Settings](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance)
