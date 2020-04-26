@@ -1,5 +1,11 @@
 This page will detail the options available in the General Settings file of CyberInfoBar
 
+## Accessing the Settings
+
+Getting to the settings couldn't be much easier. Simply open the **Settings** menu in the bar and choose **General Settings...**
+
+![CyberInfoBar Settings Menu](https://i.imgur.com/HR1ID3C.png)
+
 ## The Basics of Setting Variables
 
 In order for these settings to work properly, you have to follow Rainmeter's format of setting variables. Not to worry though, it's simple.
