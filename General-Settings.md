@@ -1,34 +1,10 @@
 This page will detail the options available in the General Settings file of CyberInfoBar
 
-## Accessing the Settings
+## Disclaimer
 
-Getting to the settings couldn't be much easier. Simply open the **Settings** menu in the bar and choose **General Settings...**
+Before reading any further, make sure you understand the [Variable Basics](https://github.com/CyberGen49/CyberInfoBar/wiki/Variable-Basics). Without this knowledge, you'll be pretty confused.
 
-![CyberInfoBar Settings Menu](https://i.imgur.com/HR1ID3C.png)
-
-## The Basics of Setting Variables
-
-In order for these settings to work properly, you have to follow Rainmeter's format of setting variables. Not to worry though, it's simple.
-
-All of CyberInfoBar's settings files will start with some comment lines that provide some information about the file. Comment lines start with a `#` character. These lines aren't read by Rainmeter, so if you accidentally change one of them, it doesn't matter.
-
-After the commented lines comes the variable section indicator, denoted by `[Variables]`. Editing this line will break the file, so refrain from doing so.
-
-To set an option, add its variable name on a new line below the variable section indicator, like so:
-
-```ini
-# This file lets you change settings!
-
-[Variables]
-newOption=My Content
-anotherNewOption=Some more content
-```
-
-Each option's variable name is in `code text` next to its title.These variables aren't case sensitive. 
-
-Note that all variables are considered overrides, which means if they aren't set, they stay as their defaults. 
-
-# General Options
+# General
 
 ### Language - `language`
 
@@ -78,11 +54,11 @@ Sets the name of each of the 5 bar menu buttons. Note that there are 5 variables
 
 * **Valid:** *Any string*
 * **Defaults:**
-  * `barMenuName1` : `System`
-  * `barMenuName2` : `Applications`
-  * `barMenuName3` : `Games`
-  * `barMenuName4` : `Utilities`
-  * `barMenuName5` : `Settings`
+    * `barMenuName1` : `System`
+    * `barMenuName2` : `Applications`
+    * `barMenuName3` : `Games`
+    * `barMenuName4` : `Utilities`
+    * `barMenuName5` : `Settings`
 
 ### Menu Paths - `barApplicationsPath`,  `barGamesPath`, `barUtilitiesPath`
 
@@ -92,6 +68,6 @@ Sets the source folder path for each of the 3 dynamic menus.
 
 * **Valid:** *Any string*
 * **Defaults:**
-  * `barMenuName2` : `Applications`
-  * `barMenuName3` : `Games`
-  * `barMenuName4` : `Utilities`
+    * `barMenuName2` : `Applications`
+    * `barMenuName3` : `Games`
+    * `barMenuName4` : `Utilities`
