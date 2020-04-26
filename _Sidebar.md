@@ -1,2 +1,1 @@
 # CyberInfoBar Wiki
-* Home
