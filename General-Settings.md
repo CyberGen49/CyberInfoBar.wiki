@@ -4,7 +4,7 @@ This page will detail the options available in the General Settings file of Cybe
 
 Before reading any further, make sure you understand the [Variable Basics](https://github.com/CyberGen49/CyberInfoBar/wiki/Variable-Basics). Without this knowledge, you'll be pretty confused.
 
-# General
+## General
 
 ### Language - `language`
 
