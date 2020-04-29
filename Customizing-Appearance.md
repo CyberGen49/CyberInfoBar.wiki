@@ -1,4 +1,4 @@
-This page will detail the creation of themes and customization options avaible in CyberInfoBar.
+This page will detail the creation of themes and customization options available in CyberInfoBar.
 
 ## Disclaimer
 
@@ -29,6 +29,58 @@ Once your new theme file is created, open the Themes menu once again and click *
 * Font Weight is the thickness of the characters of a font. Think of it like some fonts' built in settings for "Light", "Regular", "Medium", "Bold", etc. Font weights should typically be set somewhere between 100 and 1000.
 * Some settings are set to "The value of" another variable, by default. This means that they will use the same value of the variable they reference, even if that variable changes. This doesn't stop you from changing the variable though, as it can be overridden like any other.
 * The Acrylic settings also include the drop shadow seen in the bar and popout menus, so by disabling Acrylic, you'll lose the drop shadow.
+
+### Jump to an Option
+
+#### Colours and Opacity
+
+* [Bar Background Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-background-colour---barbackgroundc)
+* [Bar Decoration Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-decoration-colour---bardecorationc)
+* [Bar Text Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-text-colour---bartextc)
+* [Bar Text Hover Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-text-hover-colour---barmenuitemhoverc)
+* [Menu Background Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-background-colour---menubackgroundc)
+* [Menu Text Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-text-colour---menutextc)
+* [Menu Text Hover Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-text-hover-colour---menuitemtexthoverc)
+* [Menu Text Disabled Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-text-disabled-colour---menutextdisabledc)
+* [Menu Text Disabled Hover Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-text-disabled-hover-colour---menutextdisabledhoverc)
+* [Menu Separator Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-separator-colour---menusepc)
+* [Menu Item Hover Colour](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-item-hover-colour---menuitemhoverc)
+* [Bar Opacity](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-opacity---baropacity)
+* [Menu Opacity](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-opacity---menuopacity)
+
+#### Fonts, Sizes, and Weights
+
+* [Bar Font](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-font---barfont)
+* [Bar Font Size](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-font-size---barfontsize)
+* [Bar Font Weight](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-font-weight---barfontweight)
+* [Bar Bolded Text Font](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-bolded-text-font---barfontbold)
+* [Bar Bolded Text Font Weight](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-bolded-text-font-weight---barfontweightbold)
+* [Menu Item Font](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-item-font---menuitemfont)
+* [Menu Item Font Size](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-item-font-size---menuitemfontsize)
+* [Menu Item Font Weight](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-item-font-weight---menuitemfontweight)
+* [Menu Keyboard Shortcut Font](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-keyboard-shortcut-font---menushortcutfont)
+* [Menu Keyboard Shortcut Font Weight](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-keyboard-shortcut-font-weight---menushortcutfontweight)
+
+#### Spacing and Sizing
+
+* [Menu Vertical Offset](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-vertical-offset---menuverticaloffset)
+* [Menu Horizontal Offset](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-horizontal-offset---menuhorizontaloffset)
+* [Menu Corner Radius](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-corner-radius---menucornerradius)
+* [Menu Separator Padding](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-separator-padding---menuseppadding)
+* [Menu Item Padding](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-item-padding---menuitempadding)
+* [Menu Icon Size](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-icon-size---menuiconsize)
+* [Menu Icon Horizontal Offset](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-icon-horizontal-offset---menuiconoffsetx)
+* [Menu Icon Vertical Offset](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-icon-vertical-offset---menuiconoffsety)
+
+#### Toggles and Miscellaneous
+
+* [Menu Shortcut Hints](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-shortcut-hints---menushortcuthints)
+* [Bar Acrylic](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-acrylic---baracrylic)
+* [Menu Acrylic](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-acrylic---menuacrylic)
+* [Bar Acrylic Type](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#bar-acrylic-type---baracrylictype)
+* [Menu Acrylic Type](https://github.com/CyberGen49/CyberInfoBar/wiki/Customizing-Appearance#menu-acrylic-type---menuacrylictype)
+
+
 
 ## Colours and Opacity
 
@@ -176,42 +228,6 @@ The font weight of keyboard shortcut hints
 
 
 
-## Toggles and Miscellaneous
-
-### Menu Shortcut Hints - `menuShortcutHints`
-
-Should keyboard shortcut hints be shown in menus such as the System menu?
-
-* **Default:** `true`
-
-### Bar Acrylic - `barAcrylic`
-
-Should Windows 10 Acrylic blur be applied to the background of the bar? Set this option to false if you're experiencing poor performance.
-
-* **Default:** `true`
-
-### Menu Acrylic - `menuAcrylic`
-
-Should Windows 10 Acrylic blur be applied to the background of popup menus? Set this option to false if you're experiencing poor performance.
-
-* **Default:** The value of `barAcrylic`
-
-### Bar Acrylic Type - `barAcrylicType`
-
-The acrylic blur type to use behind the bar. `barAcrylic` must be set to true for this to do anything.
-
-* **Default:** `Acrylic`
-* Acceptable: `Acrylic`, `Blur`
-
-### Menu Acrylic Type - `menuAcrylicType`
-
-The acrylic blur type to use behind popout menus. `menuAcrylic` must be set to true for this to do anything.
-
-* **Default:** `Acrylic`
-* Acceptable: `Acrylic`, `Blur`
-
-
-
 ## Spacing and Sizing
 
 ### Menu Vertical Offset - `menuVerticalOffset`
@@ -261,3 +277,39 @@ The number of pixels menu item icons will be offset from the top left corner of 
 The number of pixels menu item icons will be offset from the top left corner of the menu item, vertically
 
 * **Default:** `4`
+
+
+
+## Toggles and Miscellaneous
+
+### Menu Shortcut Hints - `menuShortcutHints`
+
+Should keyboard shortcut hints be shown in menus such as the System menu?
+
+* **Default:** `true`
+
+### Bar Acrylic - `barAcrylic`
+
+Should Windows 10 Acrylic blur be applied to the background of the bar? Set this option to false if you're experiencing poor performance.
+
+* **Default:** `true`
+
+### Menu Acrylic - `menuAcrylic`
+
+Should Windows 10 Acrylic blur be applied to the background of popup menus? Set this option to false if you're experiencing poor performance.
+
+* **Default:** The value of `barAcrylic`
+
+### Bar Acrylic Type - `barAcrylicType`
+
+The acrylic blur type to use behind the bar. `barAcrylic` must be set to true for this to do anything.
+
+* **Default:** `Acrylic`
+* **Acceptable:** `Acrylic`, `Blur`
+
+### Menu Acrylic Type - `menuAcrylicType`
+
+The acrylic blur type to use behind popout menus. `menuAcrylic` must be set to true for this to do anything.
+
+* **Default:** `Acrylic`
+* **Acceptable:** `Acrylic`, `Blur`
